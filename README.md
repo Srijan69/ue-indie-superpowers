@@ -1,4 +1,4 @@
-# UE Indie Superpowers
+# UE Indie Superpowers 🎮
 
 **21 skills that teach an AI coding agent (like Codex) to work like a professional indie game developer in Unreal Engine 5, using Blueprints.**
 
@@ -6,7 +6,7 @@ Instead of just answering questions, your AI follows the same habits a good indi
 
 ---
 
-## What is this? (in simple words)
+## What is this? (in simple words) 💡
 
 An AI agent is smart, but it does not know *your way of working*. It might jump straight into building, add too many features, or say "done" without testing.
 
@@ -21,13 +21,13 @@ A **skill** is a small instruction file (`SKILL.md`) that tells the AI how to do
 
 The AI reads the right skill at the right time, so it behaves like an experienced teammate.
 
-## Who is it for?
+## Who is it for? 👥
 
 - Solo developers and small indie teams using **Unreal Engine 5** with **Blueprints**.
 - People who connect an AI agent to the editor through an **Unreal MCP server**.
 - Anyone who wants the AI to think about *game design and shipping*, not just code.
 
-## What you need
+## What you need 🧰
 
 | Requirement | Notes |
 |---|---|
@@ -38,7 +38,7 @@ The AI reads the right skill at the right time, so it behaves like an experience
 
 ---
 
-## Installation
+## Installation 📦
 
 ### Step 1: Download
 
@@ -102,7 +102,7 @@ If it starts **asking you design questions instead of building straight away**, 
 
 ---
 
-## What's inside
+## What's inside 📚
 
 ### Process skills (the AI follows these strictly)
 
@@ -147,7 +147,7 @@ If it starts **asking you design questions instead of building straight away**, 
 
 ---
 
-## How the skills work together
+## How the skills work together 🔗
 
 **Adding a new feature**
 
@@ -171,7 +171,7 @@ game-design-docs (level brief)  ->  level-design-workflow
 
 ---
 
-## Example prompts to try
+## Example prompts to try 💬
 
 - "Design the core loop for a cozy farming roguelite, and tell me the smallest version I can finish in two weeks."
 - "Add an interaction system with prompts, using interfaces and Enhanced Input."
@@ -180,7 +180,7 @@ game-design-docs (level brief)  ->  level-design-workflow
 - "My game runs at 35 FPS. Find out why."
 - "Make a 4-week plan to reach a vertical slice and tell me what to cut."
 
-## Add your own skill
+## Add your own skill 🧩
 
 1. Create a folder: `skills/my-skill/`
 2. Add `SKILL.md` with this header:
@@ -198,7 +198,7 @@ Instructions here...
 3. Add a row for it in `skills/using-ue-skills/SKILL.md` so the AI knows when to use it.
 4. Run the install script again.
 
-## Troubleshooting
+## Troubleshooting 🔧
 
 | Problem | Try this |
 |---|---|
@@ -207,7 +207,7 @@ Instructions here...
 | It asks too many questions | Say "use your best judgment and state your assumptions"; your instructions always win over the skills |
 | It's slow because of all the process | Tell it "skip the design phase, just prototype it in a sandbox"; you stay in control |
 
-## FAQ
+## FAQ ❓
 
 **Do I need to know C++?** No. These skills are Blueprint-first. C++ is only suggested when there is a measured reason.
 
@@ -215,10 +215,10 @@ Instructions here...
 
 **Is this only for Codex?** It was written for Codex, but the `SKILL.md` format is shared by several agents.
 
-## Contributing
+## Contributing 🤝
 
 Ideas and improvements are welcome. Open an issue or a pull request. Good additions: Niagara/VFX, audio, narrative and quests, multiplayer decisions.
 
-## License
+## License 📄
 
 MIT. See [LICENSE](LICENSE).
